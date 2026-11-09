@@ -9,3 +9,4 @@ Kostas thinks the mark is **Vlen's lodge in the woods**. [[Nairal Backett]] says
 
 ###### Notes
 -
+- [[Session 2026-11-08]]: **used.** Kostas navigated from it (Arisa reading) to **the jungle landing strip** for [[Vlen's Lodge]], after a lot of circling. Kostas's guess was right: the mark was the lodge

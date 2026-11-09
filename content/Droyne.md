@@ -9,3 +9,4 @@ Nothing else established in play: where they are, or what they remember.
 
 ###### Notes
 -
+- [[Session 2026-11-08]]: **the sceptre found in [[Vlen's Lodge]] is engraved with markings StClair thinks are connected to the Droyne.** See [[Sceptre of Ur]]

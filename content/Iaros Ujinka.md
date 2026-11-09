@@ -46,3 +46,4 @@ The same source finds it **inexplicable**: better understanding of Ancient techn
 ###### Notes
 - Ozy recovered three research notes from her computer — transcribed in [[Ujinka's Research]]. They name [[Juni]] as the colleague carrying the work on at [[Beck's World]], and record Vlen borrowing the [[Vlen's Statuette and Data Crystals|Boughene statue]] from her.
 - She had a **g-band sensor system** of her own; Vlen meant to acquire it.
+- [[Session 2026-11-08]]: a lot of her work was found in [[Vlen's Lodge]]

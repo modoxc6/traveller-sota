@@ -24,3 +24,4 @@ The **Class B surface starport** of [[Alell]]. Alell has no port in orbit, so th
 	- **Customs**: everything is scanned and disinfected. **Nothing may be imported**; guns stay aboard. Vlen's cryotube went through too, and **the scanner glitched on it**: screens glitched, confused faces. It passed on a second run and was put down to a system glitch
 	- Air-shuttle taxis and their pilots wait outside. [[Rao]] works from here
 	- There's a cargo handling station in orbit, but nothing that can help the [[Event Horizon]]
+- [[Session 2026-11-08]]: **the administrator ("Alell Actual") is cooperating with [[Gand Holcess]]**: passing his agent through with documentation, briefing his detachment off the record, ready to ground all ships. **A device in [[Vlen's Lodge]] monitors the starport's comms.** The [[Star Hunter]] last docked here fifteen months ago. Flak, mesh and jack jackets are on sale on Alell

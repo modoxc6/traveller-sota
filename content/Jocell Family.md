@@ -14,3 +14,4 @@ See the [Alell Family Tree](https://modoxc6.github.io/personal/alell-family-tree
 ###### Notes
 -
 - [[Session 2026-10-18]]: [[Marisa Jocell|Marisa]] and [[Bard Jocell|Bard]] at the homecoming. They live and work in the starport area, not Vaca Goya. Marisa claims Vlen "owes me his spaceship"
+- [[Session 2026-11-08]]: [[Marisa Jocell]] and [[Bard Jocell]] left Vaca Goya before the funeral and are out of the will reading

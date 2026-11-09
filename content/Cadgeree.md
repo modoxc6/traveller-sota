@@ -11,3 +11,4 @@ Cadgeree usually attack smaller creatures, but have been known to attack humans 
 
 ###### Notes
 -
+- [[Session 2026-11-08]]: **a swarm attacked the lodge party as they landed** at the jungle strip near [[Vlen's Lodge]]: winged flying snakes with **spiked, stinging tails**, bursting from the trees. Nasty but weak (Hans and Kostas knew). They downed **Kostas** and **Hans**; all were killed with [[Mister|misters]]. A natural one ended up in the jungle, not the savannah

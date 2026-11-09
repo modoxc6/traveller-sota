@@ -18,3 +18,8 @@ Nobody in the family knew Vlen had a wife. Unverified. See [[Claims on Vlen's Es
 	- **The GM: with no will, the widow gets everything**
 	- Kostas told her to keep it safe and trust nobody but [[Nairal Backett|Nairal]]. Later he warned her that [[Yasul Parad]] will come after the estate. She's "just so glad to meet all my new family"; the inheritance "never crossed her mind". Kostas has zero confidence she grasped it
 	- Whether she is the woman named on the certificate is unverified. The GM: it would take her homeworld's records
+- [[Session 2026-11-08]]: at the will reading: **"Does that mean I get everything?"** [[Porter Sajan]]: after a set period with no will, yes, **if she's found to be his widow**. **Volunteered for the lodge**, to see where her husband had been, and **provided one of the two shuttles**
+	- **Navigated from Kostas's map** on the Admiral's say-so, badly. **Flew into a hidden cliff** (failed Pilot): shuttle damaged
+	- In the [[Cadgeree|cadgeree]] fight she screamed and hid, then **popped up and shot the one on Kostas dead**: "surprisingly good shot". **Medic 9 brought Kostas round**
+	- In [[Vlen's Lodge]]: **"Vlen told me about this place. I dreamed of it."** Flicked through documents, tearful
+	- *[[Gand Holcess]] has a female agent coming to Alell by shuttle ([[Alahir Comms Intercept]]). Nobody at the table linked that to anyone*

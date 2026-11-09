@@ -39,3 +39,4 @@ Partly read — see above. The rest not yet described.
 -
 - [[Session 2026-10-18]]: the GM reminded the table they still have the statuette. They wondered whether it hides Vlen's will, and the Admiral wanted to break it open. **The GM confirmed it was scanned: nothing inside, not hollow**
 - [[Session 2026-10-25]]: asked again whether it could hide the will. Not hollow; the crew believe it's a component of something Ancient, not a key. Not the [[Sceptre of Ur]]
+- [[Session 2026-11-08]]: **a holo photo of the statue, taken at an auction house on [[Rhylanor]]**, was found in [[Vlen's Lodge]]. The GM: that "wraps up where that statue came from": it was an auction piece. *How that sits with Ujinka's note that a trader pulled it from the [[Boughene]] belt isn't explained*

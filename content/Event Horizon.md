@@ -87,3 +87,4 @@ Earlier on 196-1105 she was in orbit around [[Assiniboia]] tracking [[Winter Shi
 -
 - [[Session 2026-10-04]]: first space combat. Stations: Cassius pilot and captain, Kostas sensors, Ozy engineering, Gunnerson pulse laser, Atticus missiles; StClair available as an NPC. Fired all 12 missiles in four salvos of three and destroyed [[Delta 2]]. Took 77 damage and three criticals beyond the Hull one
 - [[Session 2026-10-18]]: still in orbit, damaged, no missiles. **[[Zed Cole]] joins the crew.** The crew blame the Admiral for the damage, and StClair wants to dock his pay for it. Agreed: buy missiles eventually, but don't let the Admiral fire them
+- [[Session 2026-11-08]]: receiving an upload from [[Vlen's Lodge]]: **a copy of the hidden station's intercepted Imperial transmissions.** The [[Alahir]] is in orbit over Alell too. [[Vlen's Gifts]] may restock the armoury

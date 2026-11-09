@@ -29,3 +29,4 @@ Tusal is believed to have come out of the Vargr extents. Vlen was a man that [[V
 
 ###### Notes
 -
+- [[Session 2026-11-08]]: **[[Vlen's Final Message]] shows him on it**: pupils wide and black, slurred, sleepy, recorded at the TAS hostel shortly before he died

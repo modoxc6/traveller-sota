@@ -33,3 +33,4 @@ About twenty seconds after the capsule launched the base **imploded, scrunched u
 
 ###### Notes
 -
+- [[Session 2026-11-08]]: **[[Vlen Backett|Vlen]] had a copy of the station's intercepted data** in [[Vlen's Lodge]]: **intercepted and decrypted secure Imperial transmissions, tons of them.** The crew are uploading it to the [[Event Horizon]]

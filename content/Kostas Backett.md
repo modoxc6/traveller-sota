@@ -7,7 +7,10 @@
 ###### Characteristics
 STR 7 · DEX 10 · END 7 · INT 9 (+1 from mustering out) · EDU 8 · SOC 2
 
-###### Current condition — [[Vaca Goya]], Alell, the day of the homecoming
+###### Current condition — [[Vlen's Lodge]], Alell jungle, the day after the funeral
+**Just back from unconscious, barely conscious and lightly delirious.** [[Cadgeree]] stings took him down at the landing strip (1, 5, then 8 through his armour); [[Arisa Backett]]'s Medic check (9) brought him round. The lodge's door is keyed to his biometrics, and [[Vlen's Final Message]] was for him. Still has [[Rao's Map]]. Carries a [[Mister]]; real weapons aren't allowed on Alell. **[[Vlen's Gifts]] are undivided**; the table leans to the ACR with grenade launcher for him. [[Gand Holcess]]'s [[Team Rapier]] are waiting to secure the lodge.
+
+###### Previous condition — [[Vaca Goya]], Alell, the day of the homecoming
 **Home, and holding everyone's problems.** Fit. Went down **without a protective suit**, after the GM left it to the player whether Kostas is acclimatised to the plant gas. He plans to buy a vacc suit while here. Carries a **cutlass** on his hip, and lent StClair's stun stick to Ozy.
 
 - **Has [[Rao's Map]]**, bought from the shuttle pilot [[Rao]] for Cr100, marking where she once dropped Vlen in the jungle. He thinks it's Vlen's lodge, and has shown it to no one. He has Rao's number
@@ -170,3 +173,6 @@ Rolled: 7, 7, 8, 2, 10, 9 → DEX 10, INT 9, EDU 8, END 7, STR 7, SOC 2
 ###### Notes
 -
 - [[Session 2026-10-18]]: **[[Vaca Goya]] on [[Alell]] is home.** The village has his old school and the house he grew up in, and his parents still live there. He left "to secure my fortune, chase glory in the Navy", which "could have gone better". That supports the GM's "born on Alell". The [[Roup]] homeworld from character creation is still unreconciled
+- [[Session 2026-11-08]]: gave the funeral's family eulogy (Vlen "was always there to be supportive" through the hard times). **[[Vlen's Lodge]]'s door is keyed to his biometrics.** **[[Vlen's Final Message]] was addressed to him**: "the most like your old Uncle Vlen", "I'm proud of you". Hans called him teacher's pet
+	- **Down again**: cadgeree stings for 1, 5, then 8: unconscious. [[Arisa Backett|Arisa]] shot the one on him and brought him round (Medic 9). **Ends barely conscious, lightly delirious**
+	- **[[Vlen's Gifts]]**: the table leans to **the ACR with underslung grenade launcher** for him. Not yet divided

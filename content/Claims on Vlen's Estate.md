@@ -38,3 +38,7 @@ The Admiral's argument to Yasul: Vlen's debts pass to the head of the family, or
 	- **[[Yasul Parad]]: no proof shown.** He'll take anything worth a million, and threatens killings. Kostas has promised he'll be paid once the dust settles
 	- **[[Hans Backett]]** offered Ozy Cr50,000 in furs for the will
 	- **No will in [[Vlen's House]].** Reported to [[Porter Sajan]]. The crew's plan if none turns up: it goes to Arisa, and they offer her their protection for a cut
+- [[Session 2026-11-08]]: **the will reading found no will.** [[Porter Sajan]]: a set period to find one, then the law applies, and **if Arisa is found to be the widow she gets everything.** Proceedings suspended while a party searches [[Vlen's Lodge]]
+	- **The [[Jocell Family|Jocells]] left Vaca Goya** and are out of it, per Sajan
+	- [[Yasul Parad]] sent [[Morgan]]. The Brotherhood were refused Vlen's DNA
+	- No will found at the lodge so far. Vlen's message leaves the crew [[Vlen's Gifts]] and the [[Star Hunter]]

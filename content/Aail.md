@@ -25,3 +25,4 @@ Hugs everyone, warmly and at length ("Blessed be the child", "we must protect yo
 	- **Her document: a copy of Vlen's oath of membership, with his signature (Kostas recognises it) and an identity imprint**, dated "long before Rylanor"
 	- She doesn't think anyone else's claim matters, since theirs comes first
 	- Agreed to StClair's invitation to stay aboard the [[Event Horizon]], **after the funeral, once they've got their stuff**
+- [[Session 2026-11-08]]: checked StClair's invitation aboard still stands. StClair: "valid as long as you are breathing." Her smile faltered for a millisecond. The Brotherhood were refused Vlen's DNA, and stayed around

@@ -78,6 +78,10 @@ The family expect a burial, and **the crew have the body**: it was transferred t
 - [[Session 2026-10-25]]:
 	- **Married [[Arisa Backett]] on [[Rhylanor]]** the day they met, four days before the campaign began, and left the next day. The certificate is genuine. He told her he was there for "something to do with those ancient types"
 	- **Stole the [[Sceptre of Ur]]** from the [[Brotherhood of Humaniti]] when he fled them
-	- **Owned a Far Trader, the [[Star Hunter]].** Ten years ago he told [[Marisa Jocell]] he was being followed and had her hide it; hours later [[Gand Holsiss]] arrived and questioned him. The ship has since gone missing
+	- **Owned a Far Trader, the [[Star Hunter]].** Ten years ago he told [[Marisa Jocell]] he was being followed and had her hide it; hours later [[Gand Holcess]] arrived and questioned him. The ship has since gone missing
 	- [[Merrick Backett]]: "Never told any of us what he was up to"
 	- [[Vlen's House]] in Vaca Goya holds no will
+- [[Session 2026-11-08]]: **buried in an unmarked grave on the [[Vaca Goya]] green**, Alell custom, to feed the soil. [[Porter Sajan]]'s eulogy: "not always a good man or a wise man, but he was always surprising." The lights flickered again as his body left the cryotube, which tested as working perfectly
+	- **[[Vlen's Lodge]] found**, keyed to Kostas's biometrics. His travel notes cover the [[Spinward Marches]] and beyond at extravagant cost: scientific institutions, political and corporate leaders, museums, prospecting asteroid belts. He held **a copy of the [[Winter Shipping Station|hidden station]]'s intercepted Imperial transmissions**, a device monitoring [[Alell Starport]]'s comms, much of [[Iaros Ujinka|Ujinka]]'s work, StClair's stolen research, a sceptre in a Brotherhood blanket, and [[Vlen's Artefact Register]]
+	- **[[Vlen's Final Message]]**, recorded at the TAS hostel on [[Tusal]], with someone off camera: he knew he was about to die; he wronged the crew, "it weren't personal"; he stole from StClair; he "did a lotta work to bring you all together"; the [[Star Hunter]] is theirs; and "that sumbitch Gand Holcess"
+	- [[Ozymandius Forthrast|Ozy]] said at the funeral he knew Vlen in "our merchant days", and Vlen paid him handsomely for knowledge of his corporate network

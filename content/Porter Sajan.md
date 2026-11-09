@@ -18,3 +18,5 @@ He takes his responsibilities seriously, so Kostas's parents advise **playing it
 - [[Session 2026-10-25]]: told the claims have mostly fallen away: Marisa and the Brotherhood have nothing, the wedding is legit, Yasul is a shakedown. He was shocked about the wedding. **Without a will, they're back at square one**
 	- **He had already searched [[Vlen's House]]** and found nothing; gave the crew the key to stay the night. The lodge can be searched after the funeral
 	- Told about the shot at Kostas; suggested showing the casing to [[Hans Backett]]
+- [[Session 2026-11-08]]: took Kostas's report of the shot and the **shell casing**. **The [[Jocell Family|Jocells]] have removed themselves from the will reading by leaving.** Refused the Brotherhood Vlen's DNA. Conducted the burial (unmarked grave, Alell custom) and gave the eulogy
+	- **The will reading: no will. A set number of days to find one, then the law applies; if Arisa is found to be the widow she gets everything.** He sent a party of volunteers to [[Vlen's Lodge]] to look for a copy, and **suspended proceedings** until they return

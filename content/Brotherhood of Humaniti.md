@@ -23,3 +23,4 @@ Nothing connects the Brotherhood to either killing. Noted as a candidate, not a 
 - [[Session 2026-10-25]]: **Vlen stole their cherished relic, the [[Sceptre of Ur]], when he fled.** They **worship the Ur-Human**. The oath he signed carries his signature and identity imprint
 	- **Under Regina law their claim wouldn't hold up in court**, per Ozy's Advocate roll: a claim to *all* of someone's goods has no limit. They may have a bona fide claim, but not to everything
 	- [[Graxius StClair|StClair]] has invited them aboard the [[Event Horizon]] for an extended stay after the funeral, and has a pamphlet. He wants to visit their headquarters
+- [[Session 2026-11-08]]: **kicked up a fuss at the funeral over not getting Vlen's DNA**; [[Porter Sajan]] wasn't interested. Quiet and respectful at the graveside, and still "hanging around, interested in something". **A sceptre wrapped in a blanket with their symbol was found in [[Vlen's Lodge]]**; see [[Sceptre of Ur]]

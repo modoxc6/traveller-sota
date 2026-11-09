@@ -35,3 +35,4 @@ See the [Alell Family Tree](https://modoxc6.github.io/personal/alell-family-tree
 	- Kostas's old school and old house are here. It looks smaller than he remembers
 	- The GM said the map is AI-generated; the book has none
 - [[Session 2026-10-25]]: [[Vlen's House]] is on the outskirts. That night someone fired a hunting rifle at Kostas on the way there: [[Shot at in Vaca Goya]]
+- [[Session 2026-11-08]]: **Vlen buried on the green** in an unmarked grave, Alell custom: the first settlers used their dead to grow safe crops. Lights flickered as his body left the cryotube. [[Gand Holcess]] wants his detachment briefed on the area around the village

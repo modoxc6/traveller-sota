@@ -13,3 +13,4 @@ The [[Travellers' Aid Society]] hostel in [[Credo City]] where [[Vlen Backett]] 
 
 ###### Notes
 -
+- [[Session 2026-11-08]]: **[[Vlen's Final Message]] was recorded in his room here**, with someone off camera

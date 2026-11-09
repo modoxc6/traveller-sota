@@ -11,3 +11,4 @@
 
 ###### Notes
 -
+- [[Session 2026-11-08]]: **found in [[Vlen's Lodge]]** by [[Graxius StClair|StClair]]: something **wrapped in a tattered blanket bearing the Brotherhood's symbol**. **A sceptre of greenish stone, strangely warm to the touch, engraved with strange markings he thinks are connected to the [[Droyne]].** Not certain it's the one the Brotherhood want, but it's a definite sceptre. StClair took it

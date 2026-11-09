@@ -7,7 +7,7 @@
 - **Ten years ago** Vlen arrived at the [[Alell Starport]], where Marisa works as a clerk, and **contacted her secretly: he was being followed and needed to hide his ship**
 - She **altered the starport records and hid it in a disused hangar**
 - For that favour, Vlen said he'd **leave her the ship when he died**
-- **A few hours later an Imperial Scout ship came in**, piloted by [[Gand Holsiss]], who questioned Vlen about where he'd been and where his ship was. Vlen denied everything
+- **A few hours later an Imperial Scout ship came in**, piloted by [[Gand Holcess]], who questioned Vlen about where he'd been and where his ship was. Vlen denied everything
 - **The ship later went missing.** Marisa doesn't know where it is
 - **She has the only copy of the original documentation** (per the GM). She wouldn't give [[Ozymandius Forthrast|Ozy]] ID numbers or drive signatures to trace it
 
@@ -17,3 +17,7 @@ All of this is Marisa's word, except that the documentation exists. Her claim re
 
 ###### Notes
 -
+- [[Session 2026-11-08]]: **[[Vlen's Final Message]]: "Star Hunter's yours, if ya want her… Maybe hock her for a few credits. I don't need her where I'm goin'."**
+	- **[[Gand Holcess]] asked Alell starport control about her** ([[Alahir Comms Intercept]]): **registered to Alell, been there before, last docked fifteen months ago.** Not there now
+	- **[[Team Rapier]]'s d-meters show a large natural cavern under [[Vlen's Lodge]], with a metal object big enough to be a ship.** Holcess wants a firing solution on it. *That it's the Star Hunter is an inference*
+	- *Fifteen months ago doesn't sit easily with [[Marisa Jocell]]'s story of hiding her ten years ago and her later going missing; not reconciled*

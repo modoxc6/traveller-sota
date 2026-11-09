@@ -65,3 +65,4 @@ A later added note states:
 ###### Notes
 - The crew have not yet decided whether to commit the Event Horizon to continuing the research.
 - 196-1105: the ship left [[Regina]] for [[Alell]] carrying the notes, the statue and Vlen's disks. No formal answer given, but the material is aboard
+- [[Session 2026-11-08]]: **much of Ujinka's work is in [[Vlen's Lodge]]**; [[Graxius StClair|StClair]] bagged it, along with [[Vlen's Artefact Register]]

@@ -18,3 +18,4 @@ Reported to [[Porter Sajan]]. The crew chose to let Bard sweat and deal with it 
 
 ###### Notes
 -
+- [[Session 2026-11-08]]: **Kostas reported it to [[Porter Sajan]] and handed over the shell casing.** By morning **the Jocells had cleared out and left**, flyer and all. Sajan: they've removed themselves from the will reading. Bard wasn't confronted

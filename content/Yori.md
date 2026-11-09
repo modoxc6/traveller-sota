@@ -7,3 +7,4 @@ They left because of the [[Regina Public Order Commission]]'s notice of [[Vlen B
 
 ###### Notes
 -
+- [[Session 2026-11-08]]: per [[Vlen's Final Message]], **Vlen meant to surprise Kostas at Yori at his "big sendoff in your own ship"**, with a gift

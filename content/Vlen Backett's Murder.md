@@ -36,3 +36,4 @@ Running state in [[Investigation Status]].
 
 ###### Notes
 -
+- [[Session 2026-11-08]]: **[[Vlen's Final Message]], recorded in his hostel room on [[Tusal]], with an unintelligible voice off camera**: "I'm just about outta time… I'll be goin' to sleep soon." He knew. Who was with him isn't known

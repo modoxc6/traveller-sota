@@ -21,3 +21,4 @@ Head of the [[Parad Family]], a local criminal gang on [[Alell]] with a fearsome
 	- **No proof of the loan shown**: a round number, no interest mentioned. Kostas promised, through the toilet door, that he'll get his money once the dust settles
 	- [[Merrick Backett]]: going to Yasul for money was a mistake. "He's not someone you mess around with"
 	- *The loan dates to about ten years ago, the same time [[Marisa Jocell]] hid the [[Star Hunter]] for Vlen. Connection drawn here, not at the table*
+- [[Session 2026-11-08]]: absent, "taken ill" (StClair's poisoning). Sent [[Morgan]] to the funeral and the lodge search. The GM: **not linked to [[Ven Yasha]]**, just this planet's mob boss

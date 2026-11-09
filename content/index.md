@@ -24,6 +24,7 @@ Date: 2026-06-07
 - [[Ship Finances]] — the Event Horizon's ledger: balance, monthly costs, money owed in and out
 ##### Index
 ###### Sessions
+- [[Session 2026-11-08]] — funeral and no will; the jungle flight to Vlen's lodge, cadgerees down Kostas again; Vlen's final message, his gifts, a copy of the station's Imperial intercepts, and Holcess in orbit with Team Rapier
 - [[Session 2026-10-25]] — the claims tested: the widow's certificate is genuine, the Brotherhood's won't stand, Marisa's ship is Vlen's hidden Far Trader; StClair poisons Yasul, and someone shoots at Kostas
 - [[Session 2026-10-18]] — down to Alell and home to Vaca Goya: Rao's map of where Vlen vanished, no will, and four claimants on the estate, including a widow and a Brotherhood that says he was theirs
 - [[Session 2026-10-04]] — first space combat: Delta 2 destroyed by missiles, the Event Horizon left at half Hull with a damaged jump drive; passengers delivered to Alell, Cr300,000 collected
@@ -45,23 +46,23 @@ Date: 2026-06-07
 - [[Atticus Brown]] — the Event Horizon's second gunner; cheap, wanted off-planet
 - [[Aylin Boro]] — retired admiral, hates Cassius, has Kostas mistaken for someone else (contact)
 - [[Aail]] — dancing Brotherhood of Humaniti envoy; claims Vlen signed everything over as Initiate Zu
-- [[Arisa Backett]] — Southern-accented widow nobody knew Vlen had; married on Rhylanor, certificate genuine, inherits if there's no will
-- [[Bard Jocell]] — Marisa's son; fawns over off-world nobles; Hans says he took a rifle shot at Kostas
+- [[Arisa Backett]] — Southern-accented widow nobody knew Vlen had; certificate genuine, inherits if no will turns up; came to the lodge, "dreamed of it"
+- [[Bard Jocell]] — Marisa's son; fawns over off-world nobles; Hans says he took a rifle shot at Kostas; fled Vaca Goya
 - [[Countess Parasii]] — ruler of Uakye; no connection to the investigation
 - [[Darrian Jak]] — short red-haired Tusal dealer in POC custody; the crew think he's a fall guy for being red-haired
 - [[Detective Odoy]] — met the party at the Flotsam; says Ven Yasha killed Vlen and the spy story is a cover
 - [[Gunner Gunnerson]] — the Event Horizon’s one-eyed ex-Marine gunner; carried both firefights aboard the base
 - [[Gunter Backett]] — Tomas's 15-year-old son; always wants Kostas's off-world stories
 - [[Five High Passengers]] — the drunk, the recluse, the noble, the friendly one (now crew) and the blob; Cr60,000 each at Alell
-- [[Gand Holsiss]] — captain of the Alahir, Imperial Intelligence; the Admiral's rival; questioned Vlen at Alell ten years ago
+- [[Gand Holcess]] — captain of the Alahir, Imperial Intelligence; the Admiral's rival; in orbit over Alell now, with a team on the lodge
 - [[Exceedingly Discreet]] — Llellewyoly that ran Winter Shipping's records and wanted Harlen dead; **vanished** from the Credo office 196-1105
 - [[Hans Backett]] — hunter and trapper, Tomas's brother, Backett co-head; tried to buy the will from Ozy with furs
 - [[Henna Backett]] — Kostas's mother; dotes on the Admiral, "so good to see you again"
 - [[Harlen]] — red-haired fixer who ran Winter Shipping for Ven Yasha; blew the base by closing his eyes, **fate unknown**
 - [[Marid]] — receptionist at Winter Shipping's Star Town office
-- [[Marisa Jocell]] — starport clerk and socialite; hid Vlen's Far Trader ten years ago by falsifying records, now claims it
+- [[Marisa Jocell]] — starport clerk and socialite; hid Vlen's Far Trader ten years ago by falsifying records; fled before the funeral
 - [[Merrick Backett]] — Kostas's father; "you look a mess, boy"
-- [[Morgan]] — Yasul Parad's unarmed muscle
+- [[Morgan]] — Yasul Parad's muscle; stood in for him at the funeral and came to the lodge
 - [[Nairal Backett]] — Kostas's 92-year-old great-uncle; Vlen was *his* great-uncle; knows of Vlen's lodge
 - [[Olso]] — the crew's Winter Shipping contact; collecting their Yori cargo
 - [[Pallod Norrim]] — Chief Inspector; named Jak as Vlen's killer, now refuses the crew's calls
@@ -110,6 +111,7 @@ Date: 2026-06-07
 - [[Uakye]] — tidally locked; Countess Parasii resents Efate
 - [[Vaca Goya]] — the Backetts' hilltop farming village, pop. ~1,000, ringed by mist-sprayer poles
 - [[Vlen's House]] — Vlen's dusty house on the outskirts of Vaca Goya; searched twice, no will
+- [[Vlen's Lodge]] — Vlen's turret-guarded jungle lodge, keyed to Kostas; a cavern with something ship-sized beneath
 - [[Whanga]] — second hop on the route to Alell; refuelled at the gas giant, nobody went down
 - [[Winter Shipping Station]] — three containers hidden in a Lagrangian container yard, not a station at all; **destroyed** 196-1105
 - [[Wochiers]] — four-bar atmosphere, crystal growing, bring a plant
@@ -117,12 +119,12 @@ Date: 2026-06-07
 - [[Yres]] — balkanised undersea world, radioactive atmosphere
 
 ###### Ships
-- [[Alahir]] — non-standard Scout Service ship that carried Imperial Intelligence to Regina, captained by Gand Holsiss; has departed
+- [[Alahir]] — non-standard Scout Service ship carrying Imperial Intelligence, captained by Gand Holcess; now in orbit over Alell
 - [[Delta 2]] — Far Trader posing as an Alell patrol ship; fired missiles, destroyed by the Event Horizon
 - [[Event Horizon]] — the party's Lab Ship; in orbit at Alell, Zed Cole now crew, Hull 47 of 124, jump drive damaged, no missiles, one jump of fuel
 - [[Implacable]] — Pinnace carried by the Event Horizon; one fixed beam laser
 - [[Ship Finances]] — the Event Horizon's ledger: balance, monthly costs, money owed in and out
-- [[Star Hunter]] — Vlen's Far Trader, hidden at Alell starport ten years ago, now missing; Marisa claims it
+- [[Star Hunter]] — Vlen's Far Trader, left to the crew in his final message; last docked at Alell fifteen months ago; maybe under the lodge
 
 ###### Factions
 - [[213th Fleet]] — Imperial fleet, HQ at Efate, forward base at Pixie
@@ -139,6 +141,7 @@ Date: 2026-06-07
 - [[Kaldi Research]] — private corporation running lab ships for hire across the Marches
 - [[Parad Family]] — Alell criminal gang with a fearsome reputation, unrelated to the Backetts
 - [[Regina Public Order Commission]] — Regina's civil authority; holding Vlen's estate; released his body to the crew
+- [[Team Rapier]] — Holcess's ground team on Alell, ordered to secure Vlen's lodge, non-lethal
 - [[Travellers' Aid Society]] — TAS; Vlen stayed at their hostel, their camera caught the three men
 - [[University of Regina]] — Ujinka's Department of History
 - [[Winter Shipping]] — logistics and cargo-buying company; Vlen's last call, Harlen's employer, two buildings straddling the fence, owned by Ven Yasha
@@ -164,15 +167,18 @@ Date: 2026-06-07
 
 ###### Items
 - [[Black Horizon's Growth Serum]] — grew the carthus embryos instantly; offered to the crew for their silence
-- [[Rao's Map]] — moth-eaten map marking where Rao dropped Vlen in the jungle; Kostas has it, unshown
-- [[Sceptre of Ur]] — the Brotherhood's cherished relic, stolen by Vlen when he fled
+- [[Mister]] — jungle-planet mace gun issued for Alell's jungle; 2D in a fight, StClair's exploded
+- [[Rao's Map]] — moth-eaten map marking where Rao dropped Vlen in the jungle; led the crew to his lodge
+- [[Sceptre of Ur]] — the Brotherhood's cherished relic, stolen by Vlen; a warm green Droyne-marked sceptre found in his lodge
 - [[Smashed Comms]] — yielded Winter Shipping as Vlen's last call before becoming unusable
 - [[Tusal]] — illegal seaweed-derived narcotic; Vlen was full of it when he was shot
-- [[Vlen's Statuette and Data Crystals]] — Ancient winged pillar from Boughene's asteroid belt, a fragment of an anchor array; disks hold Vlen's plan to scan Boughene; scanned, not hollow
+- [[Vlen's Gifts]] — the lodge's weapon closet: gauss pistols, plasma rifle, ACR, TL15 FGMP, injector, vacc suit
+- [[Vlen's Statuette and Data Crystals]] — Ancient winged pillar from Boughene's asteroid belt, a fragment of an anchor array; disks hold Vlen's plan to scan Boughene; photographed at a Rhylanor auction house
 
 ###### Clues
+- [[Alahir Comms Intercept]] — Handout 4: Holcess in orbit, an agent coming, Team Rapier on the lodge, a ship under it
 - [[Ancients Extinction Theories]] — competing accounts of how the Ancients vanished
-- [[Claims on Vlen's Estate]] — no will; the widow's claim holds, the Brotherhood's and Marisa's don't, Yasul's is a shakedown
+- [[Claims on Vlen's Estate]] — no will; reading suspended while the lodge is searched; the widow inherits if none turns up
 - [[Being Followed]] — apparent POC grav car at Dancado; local officers deny it was theirs
 - [[G-Band Transmissions]] — g-band dead zones cast by buried Ancient structures; found at Regina and Boughene
 - [[Investigation Status]] — running timeline and open threads
@@ -180,9 +186,12 @@ Date: 2026-06-07
 - [[Irregularities in Vlen Backett's Affairs]] — the Commission won't put in writing what's wrong with the estate
 - [[Meeting at the Flotsam]] — happened; Odoy's account contradicts the POC's case at every point
 - [[Shot at in Vaca Goya]] — rifle shot at Kostas the night before the funeral; Hans names Bard
+- [[Skeleton in the Hollow Tree]] — local man shot three times near Vlen's lodge, about ten years ago
 - [[Solomani Hypothesis]] — the Ancients seeded Humaniti from Terra; the Brotherhood's founding fact
 - [[The Device]] — carried by the third man; seems to have caused electrical interference
 - [[Three Men at Vlen's Room]] — TAS footage; two faces, one red-haired man who stayed off camera
 - [[Vlen Backett's Murder]] — drugged, then shot through the heart at close range
 - [[Vlen Backett's True Age]] — at least 180 years old, body of a 52-year-old, no anagathics; great-uncle to a 92-year-old
-- [[Vlen's Hidden Fortune]] — Vlen's lodge in the woods, location unknown; Hans is after it
+- [[Vlen's Artefact Register]] — Vlen's list of Ancient artefacts in collections, with notes on which are genuine
+- [[Vlen's Final Message]] — Vlen's drugged farewell video for Kostas: he knew he'd die, wronged the crew, left them the Star Hunter
+- [[Vlen's Hidden Fortune]] — family talk of a fortune in Vlen's lodge; the lodge found, no hoard of money
