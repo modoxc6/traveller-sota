@@ -23,3 +23,6 @@ Nobody in the family knew Vlen had a wife. Unverified. See [[Claims on Vlen's Es
 	- In the [[Cadgeree|cadgeree]] fight she screamed and hid, then **popped up and shot the one on Kostas dead**: "surprisingly good shot". **Medic 9 brought Kostas round**
 	- In [[Vlen's Lodge]]: **"Vlen told me about this place. I dreamed of it."** Flicked through documents, tearful
 	- *[[Gand Holcess]] has a female agent coming to Alell by shuttle ([[Alahir Comms Intercept]]). Nobody at the table linked that to anyone*
+- [[Session 2026-11-22]]: **"Technically, I am a Backett,"** when [[Vlen's Will]] was found leaving everything to the Backetts. **In the cavern under [[Vlen's Lodge]] she drew a pistol on the crew: "Freeze, you're under arrest."** Didn't say by whom. **The GM: she was one of the Imperials' agents** (*presumably [[Gand Holcess]]'s "her" from the [[Alahir Comms Intercept]]*)
+	- Ozy knocked her off balance; **[[Graxius StClair|StClair]] shot her dead, head exploded against the [[Star Hunter]]**. Nothing left to search
+	- *Her wedding certificate was rated genuine; whether the marriage was real or an Intelligence cover is unknown*

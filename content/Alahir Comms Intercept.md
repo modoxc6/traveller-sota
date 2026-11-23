@@ -26,3 +26,4 @@ Priority Gold, Tightbeam Laser Secure-8.
 
 ###### Notes
 -
+- [[Session 2026-11-22]]: **the agent "her" was, presumably, [[Arisa Backett]]**: the GM called her one of their agents after she tried to arrest the crew. **The "metal object" under the lodge was the [[Star Hunter]].** The Marines did move on the lodge

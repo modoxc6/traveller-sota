@@ -21,3 +21,7 @@ All of this is Marisa's word, except that the documentation exists. Her claim re
 	- **[[Gand Holcess]] asked Alell starport control about her** ([[Alahir Comms Intercept]]): **registered to Alell, been there before, last docked fifteen months ago.** Not there now
 	- **[[Team Rapier]]'s d-meters show a large natural cavern under [[Vlen's Lodge]], with a metal object big enough to be a ship.** Holcess wants a firing solution on it. *That it's the Star Hunter is an inference*
 	- *Fifteen months ago doesn't sit easily with [[Marisa Jocell]]'s story of hiding her ten years ago and her later going missing; not reconciled*
+- [[Session 2026-11-22]]: **found in the cavern under [[Vlen's Lodge]], and the crew have her.** An **Empress Marava-class Far Trader**, "slightly more impressive than your normal Far Trader". **Armament: a double turret of beam lasers, a double turret with sandcaster and missile rack. No escape pods, no air/raft. The computer has an Evade program**; no stealth system found
+	- Pre-flight task chain (Mechanics, Engineer power, Engineer M-drive, Pilot) got her up; she slingshotted out of the cavern mouth. Two Marines mag-booted onto the hull were shaken off with a barrel roll; five more chased her, plasma hits rocking the hull
+	- **[[Vlen's Will]] leaves the ship to "any of his kin who are willing to fly the damn thing"**
+	- Ends inside [[Alell]]'s atmosphere, in cloud, with the [[Alahir]] waiting in orbit

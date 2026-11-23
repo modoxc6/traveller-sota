@@ -7,7 +7,10 @@
 ###### Characteristics
 STR 7 · DEX 10 · END 7 · INT 9 (+1 from mustering out) · EDU 8 · SOC 2
 
-###### Current condition — [[Vlen's Lodge]], Alell jungle, the day after the funeral
+###### Current condition — aboard the [[Star Hunter]], in Alell's atmosphere, fleeing Imperial Marines
+Escaped [[Vlen's Lodge]] with the crew in Vlen's Far Trader, five Marines chasing and the [[Alahir]] waiting in orbit. Still recovering from the cadgerees (*his condition wasn't revisited*). From [[Vlen's Gifts]]: **the ACR with RAM grenade launcher and the TL12 vacc suit** (best reading). Knows Uncle Vlen was [[Ven Yasha]]. Found [[Vlen's Will]]; Hans and Tomas are to sort out the inheritance, apart from the ship, and Hans is now in Marine custody. [[Session 2026-11-22]].
+
+###### Previous condition — [[Vlen's Lodge]], Alell jungle, the day after the funeral
 **Just back from unconscious, barely conscious and lightly delirious.** [[Cadgeree]] stings took him down at the landing strip (1, 5, then 8 through his armour); [[Arisa Backett]]'s Medic check (9) brought him round. The lodge's door is keyed to his biometrics, and [[Vlen's Final Message]] was for him. Still has [[Rao's Map]]. Carries a [[Mister]]; real weapons aren't allowed on Alell. **[[Vlen's Gifts]] are undivided**; the table leans to the ACR with grenade launcher for him. [[Gand Holcess]]'s [[Team Rapier]] are waiting to secure the lodge.
 
 ###### Previous condition — [[Vaca Goya]], Alell, the day of the homecoming
@@ -176,3 +179,4 @@ Rolled: 7, 7, 8, 2, 10, 9 → DEX 10, INT 9, EDU 8, END 7, STR 7, SOC 2
 - [[Session 2026-11-08]]: gave the funeral's family eulogy (Vlen "was always there to be supportive" through the hard times). **[[Vlen's Lodge]]'s door is keyed to his biometrics.** **[[Vlen's Final Message]] was addressed to him**: "the most like your old Uncle Vlen", "I'm proud of you". Hans called him teacher's pet
 	- **Down again**: cadgeree stings for 1, 5, then 8: unconscious. [[Arisa Backett|Arisa]] shot the one on him and brought him round (Medic 9). **Ends barely conscious, lightly delirious**
 	- **[[Vlen's Gifts]]**: the table leans to **the ACR with underslung grenade launcher** for him. Not yet divided
+- [[Session 2026-11-22]]: from [[Vlen's Gifts]], **the ACR with RAM grenade launcher and the TL12 vacc suit** (best reading). **Found [[Vlen's Will]] on the desk**; the crew agreed [[Hans Backett|Hans]] and Tomas can sort out the inheritance, apart from the ship. Hans was then taken by the Marines. Learned **Uncle Vlen was [[Ven Yasha]]**, the name behind his own career troubles. Aboard the [[Star Hunter]] (on sensors, *by his Electronics (sensors) skill*), siding with the Admiral on orbit and jump

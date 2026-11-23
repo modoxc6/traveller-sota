@@ -34,3 +34,4 @@ If the ship is gone, the crew's plan to investigate it on Regina is dead, and th
 -
 - [[Session 2026-10-25]]: **its captain is [[Gand Holcess]]**, the Admiral's rival, confirmed by the GM. Ten years ago he came to [[Alell]] in an Imperial Scout ship and questioned [[Vlen Backett]] about his ship, the [[Star Hunter]]
 - [[Session 2026-11-08]]: **back, in orbit over [[Alell]]**, under [[Gand Holcess]]. Its identity beacon reads as a scoutship; it's armed. Directing [[Team Rapier]] on the ground and planning to pick up "the targets" as they break atmosphere; the auroras are spoiling its targeting. See [[Alahir Comms Intercept]]
+- [[Session 2026-11-22]]: still in orbit, waiting to catch the crew as they leave the atmosphere, the auroras hampering its targeting. Its Marines hit [[Vlen's Lodge]]; the crew escaped in the [[Star Hunter]]

@@ -12,3 +12,4 @@ Size, kit and position unknown.
 
 ###### Notes
 -
+- [[Session 2026-11-22]]: *taken to be the Imperial Marines who hit [[Vlen's Lodge]] (inference)*: **four to six Imperial Marines in full battle dress with huge plasma weapons, flying.** Demanded surrender under an Imperial writ. Took [[Hans Backett|Hans]]. **Fought the lodge's turrets and missile launchers once StClair switched them on: at least one killed by a missile, five left.** Two mag-booted onto the [[Star Hunter]] and were flung off; the five then chased her, firing plasma

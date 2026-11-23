@@ -42,3 +42,4 @@ The Admiral's argument to Yasul: Vlen's debts pass to the head of the family, or
 	- **The [[Jocell Family|Jocells]] left Vaca Goya** and are out of it, per Sajan
 	- [[Yasul Parad]] sent [[Morgan]]. The Brotherhood were refused Vlen's DNA
 	- No will found at the lodge so far. Vlen's message leaves the crew [[Vlen's Gifts]] and the [[Star Hunter]]
+- [[Session 2026-11-22]]: **[[Vlen's Will]] found in [[Vlen's Lodge]], and the GM says it's the current version: everything to the [[Backett Family]], the ship to any kin willing to fly it, no wife mentioned.** That ends [[Arisa Backett]]'s claim, and she turned out to be an Imperial agent (now dead). **The crew agreed [[Hans Backett|Hans]] and [[Tomas Backett|Tomas]] can be responsible for sorting out the inheritance, apart from the [[Star Hunter]]**, which the crew flew out in. Hans is now in Imperial Marine custody; nobody has taken the will to [[Porter Sajan]]

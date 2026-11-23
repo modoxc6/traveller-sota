@@ -45,3 +45,5 @@ Three sources now attach Yasha to the case — the [[Dancado]] prisoner, [[Detec
 
 ###### Notes
 -
+- [[Session 2026-11-22]]: **[[Vlen's Identity Papers]] include papers for "Ven Yasha of Regina" with [[Vlen Backett]]'s photo. Ven Yasha was Vlen** (or Vlen used the name; the papers are the evidence). [[Graxius StClair|StClair]]: "Your uncle stole all my research and fucked me over." StClair took the papers, to go public and clear his name
+	- *This sits awkwardly with [[Detective Odoy]]'s story that Ven Yasha killed Vlen, and with [[Harlen]] running [[Winter Shipping]] for Ven Yasha. Not reconciled at the table*

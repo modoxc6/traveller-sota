@@ -32,3 +32,6 @@ Per [[Team Rapier]]'s d-meters ([[Alahir Comms Intercept]]): **a large natural c
 
 ###### Notes
 -
+- [[Session 2026-11-22]]: **[[Vlen's Will]] was on the desk under old TAS journals, with [[Vlen's Identity Papers]].** The bedroom: pants and socks. **A trapdoor in the bathroom floor: narrow stairs down to the cavern, where the [[Star Hunter]] was.**
+	- **The cavern terminal runs the lodge's automated defences: auto turrets and missile launchers, all outside.** [[Graxius StClair|StClair]] turned them on against the Imperial Marines; **at least one Marine killed by a missile**. A plasma shot blew a hole in the roof. The defences were still fighting as the crew left
+	- [[Arisa Backett]] killed in the cavern. [[Morgan]] left behind at the lodge; [[Hans Backett|Hans]] taken by the Marines outside
