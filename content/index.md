@@ -24,6 +24,7 @@ Date: 2026-06-07
 - [[Ship Finances]] — the Event Horizon's ledger: balance, monthly costs, money owed in and out
 ##### Index
 ###### Sessions
+- [[Session 2026-12-20]] — escape from Alell: three light fighters downed, past the Alahir as something vast jumps in inside the jump limit; on the run via Whanga and Feri to Beck's World
 - [[Session 2026-11-22]] — gifts divided; Vlen's will found and his false IDs show he was Ven Yasha; Imperial Marines hit the lodge, Arisa unmasked as an agent and shot by StClair; escape in the Star Hunter
 - [[Session 2026-11-08]] — funeral and no will; the jungle flight to Vlen's lodge, cadgerees down Kostas again; Vlen's final message, his gifts, a copy of the station's Imperial intercepts, and Holcess in orbit with Team Rapier
 - [[Session 2026-10-25]] — the claims tested: the widow's certificate is genuine, the Brotherhood's won't stand, Marisa's ship is Vlen's hidden Far Trader; StClair poisons Yasul, and someone shoots at Kostas
@@ -87,15 +88,16 @@ Date: 2026-06-07
 - [[Alell Starport]] — Class B surface port; First Imperium stepped pyramid by a walled town
 - [[Assiniboia]] — the gas giant Regina orbits; several semi-stable Lagrangian points
 - [[Atora]] — Regina's other city, traditionalist rival to Credo
-- [[Beck's World]] — former pirate base; Ujinka's research site, StClair's ex-wife is still there
+- [[Beck's World]] — former pirate base; Ujinka's research site, StClair's ex-wife is still there; the crew's destination
 - [[Boughene]] — closed scout base, "nothing of interest" — and a g-band footprint and Ancient anchor array in its asteroid belt
 - [[Corridor]] — sector where Tusal is grown
 - [[Credo City]] — capital of Regina, 87 million; where Vlen was murdered
 - [[Dancado]] — forested region north of Credo, **the Duke's private property**; where Ujinka was killed
 - [[Dranxi Jungle]] — Alell jungle; First Imperium hunting lodges at its heart
 - [[Efate]] — high-TL crossroads, almost as influential as Regina; 213th Fleet HQ
+- [[Enope]] — next to Beck's World; on the long way round, passed over
 - [[Forboldn]] — first leg of the route to Alell; refuelled at the gas giant, nobody went down
-- [[Feri]] — civil war underway, provisional Amber classification
+- [[Feri]] — civil war underway, provisional Amber; refuelled at its starport and scout base on the run to Beck's World
 - [[Gvurrdon]] — Vargr region; the 40th Squadron's ground
 - [[Kan]] — site the Vilani misfiled as a precursor society; named in Ujinka's conference notes
 - [[Knorbes]] — Imperial game reserve; technologically restricted zone
@@ -113,7 +115,7 @@ Date: 2026-06-07
 - [[Vaca Goya]] — the Backetts' hilltop farming village, pop. ~1,000, ringed by mist-sprayer poles
 - [[Vlen's House]] — Vlen's dusty house on the outskirts of Vaca Goya; searched twice, no will
 - [[Vlen's Lodge]] — Vlen's turret-guarded jungle lodge, keyed to Kostas; the Star Hunter's cavern beneath; Marines fighting its defences
-- [[Whanga]] — second hop on the route to Alell; refuelled at the gas giant, nobody went down
+- [[Whanga]] — second hop on the route to Alell; first stop on the run from it, refuelled at the gas giant both times
 - [[Winter Shipping Station]] — three containers hidden in a Lagrangian container yard, not a station at all; **destroyed** 196-1105
 - [[Wochiers]] — four-bar atmosphere, crystal growing, bring a plant
 - [[Yori]] — where the party travelled from, leaving 185-1105
@@ -125,7 +127,7 @@ Date: 2026-06-07
 - [[Event Horizon]] — the party's Lab Ship; in orbit at Alell, Zed Cole now crew, Hull 47 of 124, jump drive damaged, no missiles, one jump of fuel
 - [[Implacable]] — Pinnace carried by the Event Horizon; one fixed beam laser
 - [[Ship Finances]] — the Event Horizon's ledger: balance, monthly costs, money owed in and out
-- [[Star Hunter]] — Vlen's Empress Marava Far Trader, found under the lodge; the crew's now, fleeing in her
+- [[Star Hunter]] — Vlen's Empress Marava Far Trader, found under the lodge; the crew's now; escaped Alell in her, bound for Beck's World
 
 ###### Factions
 - [[213th Fleet]] — Imperial fleet, HQ at Efate, forward base at Pixie
@@ -184,6 +186,7 @@ Date: 2026-06-07
 - [[Being Followed]] — apparent POC grav car at Dancado; local officers deny it was theirs
 - [[G-Band Transmissions]] — g-band dead zones cast by buried Ancient structures; found at Regina and Boughene
 - [[Investigation Status]] — running timeline and open threads
+- [[The Thing Over Alell]] — something bigger than a warship jumped in inside Alell's jump limit, blinded the system and worked on the surface
 - [[Ujinka's Research]] — her three recovered notes: the dead-zone method, the Boughene statue, and the Ancients as one entity
 - [[Irregularities in Vlen Backett's Affairs]] — the Commission won't put in writing what's wrong with the estate
 - [[Meeting at the Flotsam]] — happened; Odoy's account contradicts the POC's case at every point

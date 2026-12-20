@@ -7,3 +7,4 @@ Reached in the second week out of Regina; the [[Event Horizon]] skimmed the gas 
 
 ###### Notes
 -
+- [[Session 2026-12-20]]: **first stop on the run from [[Alell]]**: jump-1 in the [[Star Hunter]], a week; skimmed the gas giant (a couple of days). Arrived about **a week ahead of the news**, which takes two weeks to get here. Also the [[Event Horizon]]'s rendezvous point

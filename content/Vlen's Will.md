@@ -12,3 +12,4 @@
 
 ###### Notes
 -
+- [[Session 2026-12-20]]: **never handed over.** The crew fled [[Alell]] with it; Hans, who was to sort out the inheritance, is in Marine custody

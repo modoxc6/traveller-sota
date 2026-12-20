@@ -12,3 +12,5 @@ A volcanic rock with no biosphere, no resources and a pirate history is not some
 
 ###### Notes
 -
+- [[Session 2026-12-20]]: **the crew's destination**, to find [[Juni]] and Ujinka's g-band sensor before going to [[Boughene]]. Route from [[Alell]] via [[Whanga]] and [[Feri]], about four weeks: "touch and go" whether they stay ahead of the news
+	![[Attachments/Route to Beck's World.svg|500]]

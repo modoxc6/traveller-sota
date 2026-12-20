@@ -16,3 +16,4 @@ A closed scout base, a system described as uninteresting, and an Ancient anchor 
 
 ###### Notes
 -
+- [[Session 2026-12-20]]: **next after [[Beck's World]]**: the crew want the g-band sensor before they scan it. It's 3 parsecs from [[Alell]], out of jump-2 range in one go

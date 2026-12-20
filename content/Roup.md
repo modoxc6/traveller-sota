@@ -17,3 +17,4 @@ Roup's citizens practise **aquaculture on a planetary scale**, with whole oceans
 ###### Notes
 - Confirmed at the table 196-1105 as [[Kostas Backett|Kostas]]' homeworld; the Backett family are from [[Alell]]
 -
+- [[Session 2026-12-20]]: considered and passed over as the long way round to [[Beck's World]], via [[Wochiers]] and [[Enope]]

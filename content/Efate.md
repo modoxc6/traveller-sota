@@ -9,3 +9,4 @@ Visitors are cautioned that local customs and cultures change over short periods
 
 ###### Notes
 -
+- [[Session 2026-12-20]]: **ruled out as a bolt-hole: it has a naval base**, and the crew are fugitives

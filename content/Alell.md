@@ -84,3 +84,4 @@ Ahead of the next session, Tel gave Kostas's background on the people likely to 
 	- **Main trade: exotic furs and unusual minerals and ores** (per [[Tomas Backett]])
 	- Trees **taller than skyscrapers**; flocks of [[Whisperhawk|whisperhawks]]; the aurora casts **blood-red shadows**. "Very reminiscent of the Jurassic"
 	- **Air shuttles with pilots work like taxis** from the starport. It's dangerous to fly out late in the day
+- [[Session 2026-12-20]]: **left in the [[Star Hunter]].** Three light fighters waited above the clouds and were shot down. **[[The Thing Over Alell]] jumped in inside the jump limit as the crew left**, drowned the system's comms in static, raised a cyclone, and was doing something to the surface from orbit

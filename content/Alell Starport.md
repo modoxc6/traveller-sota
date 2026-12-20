@@ -25,3 +25,4 @@ The **Class B surface starport** of [[Alell]]. Alell has no port in orbit, so th
 	- Air-shuttle taxis and their pilots wait outside. [[Rao]] works from here
 	- There's a cargo handling station in orbit, but nothing that can help the [[Event Horizon]]
 - [[Session 2026-11-08]]: **the administrator ("Alell Actual") is cooperating with [[Gand Holcess]]**: passing his agent through with documentation, briefing his detachment off the record, ready to ground all ships. **A device in [[Vlen's Lodge]] monitors the starport's comms.** The [[Star Hunter]] last docked here fifteen months ago. Flak, mesh and jack jackets are on sale on Alell
+- [[Session 2026-12-20]]: the [[Implacable]] was left parked here. The [[Alahir]] traded unencrypted messages with the starport when [[The Thing Over Alell]] arrived

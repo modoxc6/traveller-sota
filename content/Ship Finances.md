@@ -75,3 +75,4 @@ Net **−Cr123,474 a month**. Without the two charters it would be **−Cr452,47
 - Retired sheet's Month 1 total: **−Cr35,474**. That's correct; the Event Horizon note's "Cr33,500 short" was a misremembering
 - The sheet's Armoury tab moved to [[Event Horizon]]
 - [[Session 2026-10-04]]: Cr300,000 fares collected; all 12 missiles fired; the month falls due at Alell
+- [[Session 2026-12-20]]: **passenger income from the [[Brotherhood of Humaniti]] monks** aboard the [[Event Horizon]], amount not given. The [[Star Hunter]] took about 10 hull damage; repair cost unknown. The table, now fugitives, has "started not worrying about the mortgage as much"

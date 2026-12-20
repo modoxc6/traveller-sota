@@ -25,3 +25,7 @@ All of this is Marisa's word, except that the documentation exists. Her claim re
 	- Pre-flight task chain (Mechanics, Engineer power, Engineer M-drive, Pilot) got her up; she slingshotted out of the cavern mouth. Two Marines mag-booted onto the hull were shaken off with a barrel roll; five more chased her, plasma hits rocking the hull
 	- **[[Vlen's Will]] leaves the ship to "any of his kin who are willing to fly the damn thing"**
 	- Ends inside [[Alell]]'s atmosphere, in cloud, with the [[Alahir]] waiting in orbit
+- [[Session 2026-12-20]]: **escaped [[Alell]].** Broke cloud cover, **shot down three light fighters** (the Admiral piloting, Kostas on the beam lasers), and ran past the [[Alahir]] as [[The Thing Over Alell]] jumped in. Learned at the table: **jump-2, fuel scoops and fuel processors, armour 4, a TL15 computer, holographic controls, fire control; the Evade module is about +1 to evasive action** (GM's discretion). **A custom job**, so not everything about her is known
+	- **Damage: about 10 to the hull** past her armour (9, 4, 6 and 7 against armour 4). *The GM's tally wasn't recorded*
+	- In dogfights she takes −3 for her tonnage, +1 for Thrust 4
+	- Jumps: Alell→[[Whanga]] (J1, a week; skimmed the gas giant), Whanga→[[Feri]] (J2, just under a week). Bound for [[Beck's World]]

@@ -9,3 +9,4 @@ By tradition, all visitors must bring an offering of a living plant to the hydro
 
 ###### Notes
 -
+- [[Session 2026-12-20]]: on the long way round to [[Beck's World]] via [[Roup]], passed over
